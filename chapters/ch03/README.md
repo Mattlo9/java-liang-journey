@@ -1,15 +1,15 @@
-# Capítulo 3: Selecciones
+# Chapter 3: Selections
 
-> **Estado:** ✅ Completado
+> **Status:** Completed
 
-## 📌 Resumen
+## Summary
 
-Expresiones booleanas, estructuras condicionales (`if`, `if-else`, `switch`), operadores lógicos y evaluación de cortocircuito.
+Boolean expressions, conditional statements (`if`, `if-else`, `switch`), logical operators, and short-circuit evaluation.
 
-## 📂 Contenido
+## Contents
 
-- [`exercises/`](exercises/) — Ejercicios seleccionados (`Exercise03_08.java` – `Exercise03_23.java`).
+- [`exercises/`](exercises/) — Selected exercises (`Exercise03_08.java` – `Exercise03_23.java`).
 
-## 🧠 Notas
+## Notes
 
-*(Espacio para exportar o resumir tus notas de Obsidian sobre este capítulo.)*
+*(Space for your summarized notes on this chapter.)*

@@ -11,7 +11,7 @@ public class Exercise03_15 {
         System.out.print("Enter a three-digit number (100-999): ");
         int number = sc.nextInt();
 
-        // Guardia de entrada: coherente con gen.nextInt(100, 1000)
+        // Input guard: matches gen.nextInt(100, 1000)
         if (number < 100 || number > 999) {
             System.out.println("Invalid input: enter a number between 100 and 999.");
             sc.close();

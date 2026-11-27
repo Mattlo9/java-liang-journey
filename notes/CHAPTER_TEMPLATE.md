@@ -1,27 +1,27 @@
-# Capítulo XX: [Título del Capítulo]
+# Chapter XX: [Chapter Title]
 
-> **Libro:** *Introduction to Java Programming and Data Structures* — Y. Daniel Liang  
-> **Estado:** 🟡 En progreso / ✅ Completado
+> **Book:** *Introduction to Java Programming and Data Structures* — Y. Daniel Liang  
+> **Status:** In Progress / Completed
 
-## 📌 Resumen
+## Summary
 
-Breve síntesis de qué trata el capítulo con tus propias palabras.
+Brief synthesis of what this chapter covers in your own words.
 
-## 🧠 Conceptos Clave
+## Key Concepts
 
-- **Concepto 1:** Explicación breve y clara.
-- **Concepto 2:** Regla importante o comportamiento interno de Java.
+- **Concept 1:** Clear and concise explanation.
+- **Concept 2:** Important rule or Java runtime behavior.
 
-## ⚠️ Errores Comunes y Aprendizajes
+## Common Pitfalls and Takeaways
 
-- Detalles en los que te equivocaste o casos borde descubiertos al depurar.
+- Mistakes made or edge cases discovered while debugging.
 
-## 💻 Ejercicios y Ejemplos Destacados
+## Highlighted Exercises and Examples
 
-| Archivo | Descripción | Aprendizaje principal |
+| File | Description | Main Takeaway |
 | :--- | :--- | :--- |
 | `exercises/ExerciseXX_01.java` | ... | ... |
 
-## ❓ Dudas / Temas a Reforzar
+## Open Questions / Topics to Review
 
-- [ ] Punto pendiente por repasar.
+- [ ] Point to revisit later.

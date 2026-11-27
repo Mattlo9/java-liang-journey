@@ -16,7 +16,7 @@ public class Exercise4_21 {
                 && imeiNumber.charAt(16) == '-'
                 && Character.isDigit(imeiNumber.charAt(0))
                 && Character.isDigit(imeiNumber.charAt(1))
-                // ... resto de índices (3 al 8, 0 al 15, y 17)
+                // ... remaining indices (3 to 8, 10 to 15, and 17)
                 && Character.isDigit(imeiNumber.charAt(17));
 
         if (isValid) {

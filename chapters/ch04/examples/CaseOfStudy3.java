@@ -17,7 +17,7 @@ public class CaseOfStudy3 {
         
         if ('A' <= ch && ch <= 'F') {
             int value = ch - 'A' + 10;
-            System.out.println("The decimal value por hex digit " + ch + " is" + value);
+            System.out.println("The decimal value for hex digit " + ch + " is " + value);
         } else if (Character.isDigit(ch)) {
             System.out.println("The decimal value for hex digit " + ch + " is " + ch);
         } else {

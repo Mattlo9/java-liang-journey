@@ -6,17 +6,17 @@ public class Exercise02_02 {
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter length of the sides and height of the equilateral triangle: ");
-        double side = sc.nextDouble();    // Lee el 3 (o primer número)
-        double length = sc.nextDouble();  // Lee el 5 (o segundo número)
+        double side = sc.nextDouble();    // Reads the first value (side)
+        double length = sc.nextDouble();  // Reads the second value (length)
 
         double area = (Math.sqrt(3) / 4) * Math.pow(side, 2);
         double volume = area * length;
 
-        // Truncar o redondear a 2 decimales
-        double areaTruncada = (long)(area * 100) / 100.0;
-        double volumeTruncado = (long)(volume * 100 + 0.5) / 100.0;
+        // Truncate or round to 2 decimal places
+        double truncatedArea = (long)(area * 100) / 100.0;
+        double roundedVolume = (long)(volume * 100 + 0.5) / 100.0;
 
-        System.out.println("The area is " + areaTruncada);
-        System.out.println("The volume of the Triangular prism is " + volumeTruncado);
+        System.out.println("The area is " + truncatedArea);
+        System.out.println("The volume of the Triangular prism is " + roundedVolume);
     }
 }

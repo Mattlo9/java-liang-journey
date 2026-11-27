@@ -17,22 +17,22 @@ public class Exercise02_08 {
 static void showCurrentTime(int gmt) {
     long totalMilliseconds = System.currentTimeMillis();
 
-        // Obtener el total de segundos
+        // Get total seconds
         long totalSeconds = totalMilliseconds / 1000;
 
-        // Calcular el segundo actual (0 a 59)
+        // Compute the current second (0 to 59)
         long currentSecond = totalSeconds % 60;
 
-        // Obtener el total de minutos
+        // Get total minutes
         long totalMinutes = totalSeconds / 60;
 
-        // Calcular el minuto actual (0 a 59)
+        // Compute the current minute (0 to 59)
         long currentMinute = totalMinutes % 60;
 
-        // Obtener el total de horas
+        // Get total hours
         long totalHours = totalMinutes / 60;
 
-        // Calcular la hora actual en formato 24h GMT (0 a 23)
+        // Compute the current hour in 24h GMT format (0 to 23)
         long currentHour = totalHours % 24;
 
         long localHour = (currentHour + gmt) % 24;
@@ -40,7 +40,7 @@ static void showCurrentTime(int gmt) {
             localHour += 24;
         }
 
-        // Mostrar la hora en consola
+        // Display current time in the console
         System.out.println("Current time is " + localHour + ":" 
             + currentMinute + ":" + currentSecond + " GMT");
 }

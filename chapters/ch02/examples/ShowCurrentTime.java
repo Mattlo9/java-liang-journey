@@ -18,12 +18,12 @@ public class ShowCurrentTime {
 
         long currentHour = totalHour % 24;
 
-        // Definir el desfase horario de tu país
+        // Set the time zone offset for your country
         int timeZoneOffset = -5;
 
-        // Se suma 24 antes del módulo para evitar números negativos
+        // Add 24 before the modulo operation to avoid negative numbers
         long localHour = (currentHour + timeZoneOffset + 24) % 24;
 
-        System.out.println("Hora local: " + localHour + ":" + currentMinute + ":" + currentSecond);
+        System.out.println("Local time: " + localHour + ":" + currentMinute + ":" + currentSecond);
     }
 }

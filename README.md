@@ -1,34 +1,34 @@
-# ☕ Java Learning Journey — Y. Daniel Liang
+# Java Learning Journey — Y. Daniel Liang
 
 ![Java](https://img.shields.io/badge/Java-JDK%2026-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Estado](https://img.shields.io/badge/Estado-En%20Progreso-2ea44f?style=for-the-badge)
-![Libro](https://img.shields.io/badge/Libro-Y.%20Daniel%20Liang-007396?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-In%20Progress-2ea44f?style=for-the-badge)
+![Book](https://img.shields.io/badge/Book-Y.%20Daniel%20Liang-007396?style=for-the-badge)
 
-Repositorio de seguimiento personal del libro ***Introduction to Java Programming and Data Structures*** de **Y. Daniel Liang**. Aquí documento mi progreso capítulo por capítulo mediante notas propias, casos de estudio, ejercicios resueltos y un proyecto evolutivo.
-
----
-
-## 🎯 Objetivo
-
-Construir una base sólida en **Java**, programación orientada a objetos, estructuras de datos y concurrencia a través de práctica constante: lectura activa, resolución de ejercicios sin atajos, depuración con *debugger* y evolución iterativa de un proyecto real.
+Personal study repository tracking my progress through ***Introduction to Java Programming and Data Structures*** by **Y. Daniel Liang**. It organizes chapter-by-chapter study notes, textbook examples, solved exercises, and an evolving hands-on project.
 
 ---
 
-## 📁 Estructura del Repositorio
+## Goal
+
+Build a strong foundation in **Java**, object-oriented programming, data structures, and concurrency through consistent practice: active reading, solving exercises without shortcuts, debugging with breakpoints, and iteratively evolving a real console application.
+
+---
+
+## Repository Structure
 
 ```text
-JavaBook/
-├── chapters/                  # Progreso por capítulo del libro
-│   ├── ch02/                  # Cap. 2: Programación elemental
-│   │   ├── README.md          # Notas y resumen del capítulo
-│   │   ├── examples/          # Casos de estudio y ejemplos del libro
-│   │   └── exercises/         # Ejercicios resueltos
-│   ├── ch03/                  # Cap. 3: Selecciones
-│   ├── ch04/                  # Cap. 4: Funciones matemáticas, caracteres y String
-│   └── chXX/                  # Próximos capítulos...
-├── notes/                     # Plantillas y notas generales / guías rápidas
-│   └── CHAPTER_TEMPLATE.md    # Plantilla para notas de cada capítulo
-├── projects/                  # Proyecto evolutivo (v1, v2, v3) y mini-proyectos
+java-liang-journey/
+├── chapters/                  # Progress organized by book chapter
+│   ├── ch02/                  # Ch. 2: Elementary Programming
+│   │   ├── README.md          # Chapter notes and summary
+│   │   ├── examples/          # Book examples and case studies
+│   │   └── exercises/         # Solved chapter exercises
+│   ├── ch03/                  # Ch. 3: Selections
+│   ├── ch04/                  # Ch. 4: Mathematical Functions, Characters, and Strings
+│   └── chXX/                  # Upcoming chapters...
+├── notes/                     # Templates and cross-chapter reference notes
+│   └── CHAPTER_TEMPLATE.md    # Markdown template for chapter notes
+├── projects/                  # Evolving project (v1, v2, v3) and mini-projects
 │   └── README.md
 ├── .gitignore
 └── README.md
@@ -36,80 +36,80 @@ JavaBook/
 
 ---
 
-## 📊 Progreso del Libro
+## Book Progress
 
-> **Avance actual:** `4 / 24` capítulos principales completados (`17%`)
+> **Current progress:** `4 / 24` core chapters completed (`17%`)
 
-### Base Inicial (Completada)
-| Cap. | Tema | Estado | Carpeta |
+### Initial Foundation (Completed)
+| Ch. | Topic | Status | Directory |
 | :---: | :--- | :---: | :--- |
-| 1 | Introducción a las computadoras, programas y Java | ✅ Completado | — |
-| 2 | Programación elemental | ✅ Completado | [`chapters/ch02`](chapters/ch02/) |
-| 3 | Selecciones | ✅ Completado | [`chapters/ch03`](chapters/ch03/) |
+| 1 | Introduction to Computers, Programs, and Java | Completed | — |
+| 2 | Elementary Programming | Completed | [`chapters/ch02`](chapters/ch02/) |
+| 3 | Selections | Completed | [`chapters/ch03`](chapters/ch03/) |
 
-### Fase 1: Modularidad Básica y Control de Complejidad
-| Cap. | Tema | Estado | Carpeta |
+### Phase 1: Basic Modularity and Complexity Control
+| Ch. | Topic | Status | Directory |
 | :---: | :--- | :---: | :--- |
-| 4 | Funciones matemáticas, caracteres y `String` | ✅ Completado | [`chapters/ch04`](chapters/ch04/) |
-| 5 | Bucles (*Loops*) | ⏳ Pendiente | — |
-| 6 | Métodos (*Methods*) | ⏳ Pendiente | — |
-| 7 | Arreglos unidimensionales | ⏳ Pendiente | — |
-| 8 | Arreglos multidimensionales | ⏳ Pendiente | — |
+| 4 | Mathematical Functions, Characters, and Strings | Completed | [`chapters/ch04`](chapters/ch04/) |
+| 5 | Loops | Pending | — |
+| 6 | Methods | Pending | — |
+| 7 | Single-Dimensional Arrays | Pending | — |
+| 8 | Multidimensional Arrays | Pending | — |
 
-### Fase 2: Diseño Orientado a Objetos
-| Cap. | Tema | Estado | Carpeta |
+### Phase 2: Object-Oriented Design
+| Ch. | Topic | Status | Directory |
 | :---: | :--- | :---: | :--- |
-| 9 | Objetos y Clases | ⏳ Pendiente | — |
-| 10 | Pensamiento Orientado a Objetos | ⏳ Pendiente | — |
-| 11 | Herencia y Polimorfismo | ⏳ Pendiente | — |
-| 12 | Manejo de Excepciones y Archivos de Texto (I/O) | ⏳ Pendiente | — |
-| 13 | Clases Abstractas e Interfaces | ⏳ Pendiente | — |
+| 9 | Objects and Classes | Pending | — |
+| 10 | Object-Oriented Thinking | Pending | — |
+| 11 | Inheritance and Polymorphism | Pending | — |
+| 12 | Exception Handling and Text I/O | Pending | — |
+| 13 | Abstract Classes and Interfaces | Pending | — |
 
-> *Nota: Los capítulos 14–16 (JavaFX) se omiten por ahora; el capítulo 17 (Binary I/O) queda como opcional.*
+> *Note: Chapters 14–16 (JavaFX) are skipped for now; Chapter 17 (Binary I/O) is optional.*
 
-### Fase 3: Recursión, Genéricos y Colecciones
-| Cap. | Tema | Estado | Carpeta |
+### Phase 3: Recursion, Generics, and Collections
+| Ch. | Topic | Status | Directory |
 | :---: | :--- | :---: | :--- |
-| 18 | Recursión | ⏳ Pendiente | — |
-| 19 | Genéricos (*Generics*) | ⏳ Pendiente | — |
-| 20 | Listas, Pilas y Colas (`List`, `Stack`, `Queue`) | ⏳ Pendiente | — |
-| 21 | Conjuntos y Mapas (`Set`, `Map`) | ⏳ Pendiente | — |
+| 18 | Recursion | Pending | — |
+| 19 | Generics | Pending | — |
+| 20 | Lists, Stacks, Queues, and Priority Queues | Pending | — |
+| 21 | Sets and Maps | Pending | — |
 
-### Etapa Posterior: Estructuras de Datos Avanzadas y Concurrencia
-| Cap. | Tema | Estado | Carpeta |
+### Later Stage: Advanced Data Structures and Concurrency
+| Ch. | Topic | Status | Directory |
 | :---: | :--- | :---: | :--- |
-| 22 | Desarrollo de algoritmos eficientes (Big-O) | ⏳ Pendiente | — |
-| 23 | Ordenamiento (*Sorting*) | ⏳ Pendiente | — |
-| 24 | Implementación de Listas, Pilas, Colas y Colas de Prioridad | ⏳ Pendiente | — |
-| 25 | Árboles Binarios de Búsqueda (BST) | ⏳ Pendiente | — |
-| 26 | Árboles AVL | ⏳ Pendiente | — |
-| 27 | Hashing y Tablas Hash | ⏳ Pendiente | — |
-| 28 | Grafos y aplicaciones | ⏳ Pendiente | — |
-| 32 | Multihilo y programación paralela | ⏳ Pendiente | — |
+| 22 | Developing Efficient Algorithms (Big-O) | Pending | — |
+| 23 | Sorting | Pending | — |
+| 24 | Implementing Lists, Stacks, Queues, and Priority Queues | Pending | — |
+| 25 | Binary Search Trees (BST) | Pending | — |
+| 26 | AVL Trees | Pending | — |
+| 27 | Hashing | Pending | — |
+| 28 | Graphs and Applications | Pending | — |
+| 32 | Multithreading and Parallel Programming | Pending | — |
 
 ---
 
-## 🛠️ Proyecto Evolutivo
+## Evolving Project
 
-El aprendizaje del libro se consolida en un proyecto práctico que evoluciona por versiones en [`projects/`](projects/):
+Concepts from the book are consolidated into a practical project that grows across versions in [`projects/`](projects/):
 
-- [ ] **v1 (Fase 1):** Aplicación de consola usando métodos bien separados y arreglos.
-- [ ] **v2 (Fase 2):** Refactorización a POO con clases, interfaces, excepciones personalizadas y persistencia en archivos de texto/CSV.
-- [ ] **v3 (Fase 3):** Migración a colecciones (`List`, `Set`, `Map`), pruebas unitarias con JUnit 5 y persistencia en SQLite (JDBC).
+- [ ] **v1 (Phase 1):** Console application built with well-separated methods and arrays.
+- [ ] **v2 (Phase 2):** Refactored to OOP using classes, interfaces, custom exceptions, and text/CSV file persistence.
+- [ ] **v3 (Phase 3):** Migrated to standard collections (`List`, `Set`, `Map`), JUnit 5 unit tests, and SQLite persistence (JDBC).
 
 ---
 
-## ▶️ Cómo Ejecutar los Ejercicios
+## Running the Exercises
 
-Requiere **JDK 25+** (actualmente usando **OpenJDK 26**).
+Requires **JDK 25+** (currently running on **OpenJDK 26**).
 
-Ejecutar un archivo directamente desde la raíz del repositorio:
+Run a single-file program directly from the repository root:
 
 ```bash
 java chapters/ch04/exercises/Exercise4_02.java
 ```
 
-O compilar y ejecutar desde la raíz del proyecto:
+Or compile and run with packages from the root directory:
 
 ```bash
 javac -d out chapters/ch02/exercises/Exercise02_01.java
@@ -118,11 +118,11 @@ java -cp out chapters.ch02.exercises.Exercise02_01
 
 ---
 
-## ✍️ Convenciones del Repositorio
+## Repository Conventions
 
-- **Paquetes:** `chapters.chXX.exercises` y `chapters.chXX.examples`.
-- **Notas:** Cada capítulo incluye un `README.md` creado a partir de [`notes/CHAPTER_TEMPLATE.md`](notes/CHAPTER_TEMPLATE.md) con resúmenes escritos con mis propias palabras.
-- **Commits sugeridos:**
+- **Packages:** `chapters.chXX.exercises` and `chapters.chXX.examples`.
+- **Chapter Notes:** Each chapter has a `README.md` created from [`notes/CHAPTER_TEMPLATE.md`](notes/CHAPTER_TEMPLATE.md) written in my own words.
+- **Suggested Commits:**
   - `docs(ch05): add chapter 5 notes`
   - `feat(ch05): solve exercises 5.1 and 5.17`
   - `feat(project-v1): implement inventory console menu`

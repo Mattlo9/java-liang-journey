@@ -1,16 +1,16 @@
-# Capítulo 2: Programación Elemental
+# Chapter 2: Elementary Programming
 
-> **Estado:** ✅ Completado
+> **Status:** Completed
 
-## 📌 Resumen
+## Summary
 
-Fundamentos de entrada por consola (`Scanner`), variables, tipos de datos primitivos, operadores aritméticos, constantes y conversiones de tipo.
+Fundamentals of console input (`Scanner`), variables, primitive data types, arithmetic operators, constants, and type casting.
 
-## 📂 Contenido
+## Contents
 
-- [`examples/`](examples/) — Ejemplos del libro (`SalesTax.java`, `ShowCurrentTime.java`).
-- [`exercises/`](exercises/) — 23 ejercicios resueltos (`Exercise02_01.java` – `Exercise02_23.java`).
+- [`examples/`](examples/) — Textbook examples (`SalesTax.java`, `ShowCurrentTime.java`).
+- [`exercises/`](exercises/) — 23 solved exercises (`Exercise02_01.java` – `Exercise02_23.java`).
 
-## 🧠 Notas
+## Notes
 
-*(Espacio para exportar o resumir tus notas de Obsidian sobre este capítulo.)*
+*(Space for your summarized notes on this chapter.)*

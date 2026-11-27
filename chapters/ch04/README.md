@@ -1,16 +1,16 @@
-# Capítulo 4: Funciones Matemáticas, Caracteres y `String`
+# Chapter 4: Mathematical Functions, Characters, and Strings
 
-> **Estado:** ✅ Completado
+> **Status:** Completed
 
-## 📌 Resumen
+## Summary
 
-Uso de la clase `Math`, manejo de caracteres (`char`, Unicode, `Character`), manipulación de cadenas con `String` y formato de salida.
+Working with the `Math` class, character handling (`char`, Unicode, `Character`), `String` manipulation, and formatted console output.
 
-## 📂 Contenido
+## Contents
 
-- [`examples/`](examples/) — Casos de estudio del capítulo (`CaseOfStudy.java` – `CaseOfStudy4.java`).
-- [`exercises/`](exercises/) — Ejercicios resueltos (`Exercise4_02.java`, `Exercise4_15.java`, `Exercise4_21.java`).
+- [`examples/`](examples/) — Chapter case studies (`CaseOfStudy.java` – `CaseOfStudy4.java`).
+- [`exercises/`](exercises/) — Solved exercises (`Exercise4_02.java`, `Exercise4_15.java`, `Exercise4_21.java`).
 
-## 🧠 Notas
+## Notes
 
-*(Espacio para exportar o resumir tus notas de Obsidian sobre este capítulo.)*
+*(Space for your summarized notes on this chapter.)*
