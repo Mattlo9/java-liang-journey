@@ -1,14 +1,15 @@
-# Chapter 5: Loops  
-> **Status:** Completed
+# Chapter 5: Loops
+
+> **Status:** In Progress (Theory completed; exercises pending)
 
 ## Summary
 
-Working with the `Math` class, character handling (`char`, Unicode, `Character`), `String` manipulation, and formatted console output.
+Working with repetition control structures in Java: `while`, `do-while`, and `for` loops, loop design strategies, sentinel-controlled loops, nested loops, minimizing numeric errors, and `break`/`continue` statements.
 
 ## Contents
 
-- [`examples/`](examples/) — Chapter case studies (`CaseOfStudy.java` – `CaseOfStudy4.java`).
-- [`exercises/`](exercises/) — Solved exercises (`Exercise4_02.java`, `Exercise4_15.java`, `Exercise4_21.java`).
+- [`examples/`](examples/) — Chapter listings, checkpoints, and case studies (`Listing5_1.java`, `Listing5_4.java`, `Listing5_7.java`, `Listing_5_14.java`, `CheckPoint5_2_2.java`, `CheckPoint5_2_3.java`, `CaseOfStudy5_3.java`, `CaseOfStudy5_11_1.java`, `CaseOfStudy5_11_2.java`, `CaseOfStudy5_14.java`).
+- [`exercises/`](exercises/) — Chapter exercises *(in progress — pending)*.
 
 ## Notes
 
@@ -40,3 +41,23 @@ Working with the `Math` class, character handling (`char`, Unicode, `Character`)
 
 ## 5.6 The `do-while` Loop
 - It is the same as a `while` loop, except that it executes the loop body first and then checks the **loop-continuation-condition**.
+
+## 5.7 The `for` Loop
+- Ideal when the number of repetitions is known beforehand (counter-controlled loops).
+- Combines initialization, loop-continuation-condition, and action-after-each-iteration in a single header: `for (initial-action; loop-continuation-condition; action-after-each-iteration)`.
+
+## 5.8 Which Loop to Use?
+- **`for` loop:** Best when the number of iterations is known in advance.
+- **`while` loop:** Best when the number of iterations is not fixed (e.g., sentinel-controlled loops).
+- **`do-while` loop:** Best when the loop body must execute at least once before testing the condition.
+
+## 5.9 Nested Loops
+- A loop placed inside the body of another loop (e.g., printing a multiplication table in `Listing5_7.java`).
+- For each iteration of the outer loop, the inner loop executes completely.
+
+## 5.10 Minimizing Numeric Errors
+- Avoid using floating-point values as loop counters or for equality comparisons, as binary floating-point representation can introduce rounding errors. Prefer integer counters when possible.
+
+## 5.12 Keywords `break` and `continue`
+- **`break`:** Immediately terminates the innermost loop.
+- **`continue`:** Skips the remaining statements in the current iteration and jumps to the next iteration (evaluating the condition in `while`/`do-while` or the update step in `for`).

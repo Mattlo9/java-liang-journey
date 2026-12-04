@@ -51,7 +51,7 @@ java-liang-journey/
 | Ch. | Topic | Status | Directory |
 | :---: | :--- | :---: | :--- |
 | 4 | Mathematical Functions, Characters, and Strings | Completed | [`chapters/ch04`](chapters/ch04/) |
-| 5 | Loops | Pending | — |
+| 5 | Loops | In Progress | [`chapters/ch05`](chapters/ch05/) |
 | 6 | Methods | Pending | — |
 | 7 | Single-Dimensional Arrays | Pending | — |
 | 8 | Multidimensional Arrays | Pending | — |
