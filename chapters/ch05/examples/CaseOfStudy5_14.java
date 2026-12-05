@@ -22,6 +22,11 @@ public class CaseOfStudy5_14 {
 
     static boolean isPrime(int number) {
         int i = 2;
+        
+        if (number <= 1) {
+            return false;
+        }
+
         while (i <= number / 2) {
             if (number % i == 0) {
                 return false;
