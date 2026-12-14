@@ -1,6 +1,6 @@
-# Chapter 5: Loops
+﻿# Chapter 5: Loops
 
-> **Status:** In Progress (Theory completed; exercises pending)
+> **Status:** Completed
 
 ## Summary
 
@@ -9,7 +9,7 @@ Working with repetition control structures in Java: `while`, `do-while`, and `fo
 ## Contents
 
 - [`examples/`](examples/) — Chapter listings, checkpoints, and case studies (`Listing5_1.java`, `Listing5_4.java`, `Listing5_7.java`, `Listing_5_14.java`, `CheckPoint5_2_2.java`, `CheckPoint5_2_3.java`, `CaseOfStudy5_3.java`, `CaseOfStudy5_11_1.java`, `CaseOfStudy5_11_2.java`, `CaseOfStudy5_14.java`).
-- [`exercises/`](exercises/) — Chapter exercises *(in progress — pending)*.
+- [`exercises/`](exercises/) — Chapter exercises *(completed)*.
 
 ## Notes
 

@@ -25,6 +25,8 @@ java-liang-journey/
 │   │   └── exercises/         # Solved chapter exercises
 │   ├── ch03/                  # Ch. 3: Selections
 │   ├── ch04/                  # Ch. 4: Mathematical Functions, Characters, and Strings
+│   ├── ch05/                  # Ch. 5: Loops
+│   ├── ch06/                  # Ch. 6: Methods
 │   └── chXX/                  # Upcoming chapters...
 ├── notes/                     # Templates and cross-chapter reference notes
 │   └── CHAPTER_TEMPLATE.md    # Markdown template for chapter notes
@@ -38,7 +40,7 @@ java-liang-journey/
 
 ## Book Progress
 
-> **Current progress:** `4 / 24` core chapters completed (`17%`)
+> **Current progress:** `5 / 24` core chapters completed (`21%`)
 
 ### Initial Foundation (Completed)
 | Ch. | Topic | Status | Directory |
@@ -51,8 +53,8 @@ java-liang-journey/
 | Ch. | Topic | Status | Directory |
 | :---: | :--- | :---: | :--- |
 | 4 | Mathematical Functions, Characters, and Strings | Completed | [`chapters/ch04`](chapters/ch04/) |
-| 5 | Loops | In Progress | [`chapters/ch05`](chapters/ch05/) |
-| 6 | Methods | Pending | — |
+| 5 | Loops | Completed | [`chapters/ch05`](chapters/ch05/) |
+| 6 | Methods | In Progress | [`chapters/ch06`](chapters/ch06/) |
 | 7 | Single-Dimensional Arrays | Pending | — |
 | 8 | Multidimensional Arrays | Pending | — |
 
