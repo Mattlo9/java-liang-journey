@@ -2,7 +2,7 @@ package chapters.ch06.exercises;
 
 import java.util.Scanner;
 
-public class Exercise5_18 {
+public class Exercise6_18 {
     void main() {
         Scanner sc = new Scanner(System.in);
 

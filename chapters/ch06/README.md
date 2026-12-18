@@ -10,7 +10,7 @@
 
 - [`examples/`](examples/) — Chapter listings (`Listing6_6.java`).
 - [`exercises/`](exercises/) — Solved exercises *(in progress)*:
-  - [`Exercise5_18.java`](exercises/Exercise5_18.java) — Password validation (`isValidPassword`).
+  - [`Exercise6_18.java`](exercises/Exercise6_18.java) — Password validation (`isValidPassword`).
   - [`Exercise6_20.java`](exercises/Exercise6_20.java) — Count letters in a string (`countLetters`).
   - [`Exercise6_26.java`](exercises/Exercise6_26.java) — Palindromic primes (`printPalindromicPrimes`).
 
