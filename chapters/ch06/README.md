@@ -1,4 +1,4 @@
-﻿# Chapter 6: Methods
+# Chapter 6: Methods
 
 > **Status:** In Progress (just started)
 
@@ -8,8 +8,11 @@
 
 ## Contents
 
-- [`examples/`](examples/) — Chapter listings, checkpoints, and case studies (`Listing5_1.java`, `Listing5_4.java`, `Listing5_7.java`, `Listing_5_14.java`, `CheckPoint5_2_2.java`, `CheckPoint5_2_3.java`, `CaseOfStudy5_3.java`, `CaseOfStudy5_11_1.java`, `CaseOfStudy5_11_2.java`, `CaseOfStudy5_14.java`).
-- [`exercises/`](exercises/) — Chapter exercises *(in progress — pending)*.
+- [`examples/`](examples/) — Chapter listings (`Listing6_6.java`).
+- [`exercises/`](exercises/) — Solved exercises *(in progress)*:
+  - [`Exercise5_18.java`](exercises/Exercise5_18.java) — Password validation (`isValidPassword`).
+  - [`Exercise6_20.java`](exercises/Exercise6_20.java) — Count letters in a string (`countLetters`).
+  - [`Exercise6_26.java`](exercises/Exercise6_26.java) — Palindromic primes (`printPalindromicPrimes`).
 
 ## Notes
 
